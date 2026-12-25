@@ -1,0 +1,13 @@
+# Rendered output and intermediate frames (rebuild with ./build_short1.sh)
+build/
+*.mp4
+!assets/**/*.mp4
+# Secrets and local environment
+.env
+.env.*
+*.key
+*.pem
+# Python
+__pycache__/
+*.pyc
+.venv/
